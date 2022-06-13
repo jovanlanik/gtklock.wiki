@@ -26,7 +26,7 @@ window {
 The background url can be absolute or relative to the style file. If the image fails to load, the color is used.
 ## Per monitor backgrounds
 Each window is named after the output, for example `window#eDP-1` or `window#HDMI-A-1`.
-### References
+## References
 - https://docs.gtk.org/gtk3/css-overview.html
 - https://github.com/jovanlanik/gtklock/issues/2
 - https://github.com/jovanlanik/gtklock/issues/14
@@ -38,14 +38,14 @@ Add the lines to the top of `/etc/pam.d/gtklock`:
 auth            sufficient      pam_unix.so try_first_pass likeauth nullok
 auth            sufficient      pam_fprintd.so
 ```
-### References
+## References
 - https://wiki.archlinux.org/title/Fprint
 - https://github.com/swaywm/swaylock/issues/61#issuecomment-965175390
 - https://github.com/jovanlanik/gtklock/issues/11
 
 # Modules
 Module support is work-in-progress.
-### References
+## References
 - https://github.com/jovanlanik/gtklock-example-module
 
 
