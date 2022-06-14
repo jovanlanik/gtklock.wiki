@@ -12,7 +12,7 @@ This example is adapted from https://github.com/jovanlanik/gtklock/issues/16#iss
 for o in HDMI-A-2 DP-1 eDP-1
 do
 	grim -o "$o" "/tmp/$o.png"
-	corrupter -mag 1 -boffset 3 -meanabber 5 "/tmp/$o.png" "/tmp/$o.png" &
+	corrupter "/tmp/$o.png" "/tmp/$o.png" &
 done
 wait
 exec gtklock -s ~/.config/gtklock/style.css "$@"
