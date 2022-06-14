@@ -24,8 +24,10 @@ window {
 }
 ```
 The background url can be absolute or relative to the style file. If the image fails to load, the color is used.
-## Per monitor backgrounds
+## Per monitor background
 Each window is named after the output, for example `window#eDP-1` or `window#HDMI-A-1`.
+
+A full example can be found [here](https://github.com/jovanlanik/gtklock/wiki/Per-monitor-background-example).
 ## References
 - https://docs.gtk.org/gtk3/css-overview.html
 - https://github.com/jovanlanik/gtklock/issues/2
