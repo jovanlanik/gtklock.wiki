@@ -1,19 +1,36 @@
 # Summary
 - [Usage](#Usage)
+- [Config](#Config)
 - [Styling](#Styling)
 - [Fingerprint support](#Fingerprint-support)
 - [Modules](#Modules)
 # Usage
 - Lock screen: `$ gtklock`
 - Lock screen and daemonize: `$ gtklock -d`
-- Load example style: `$ gtklock -s ./assets/example-style.css`
+- Specify config file: `$ gtklock -c /path/to/config.ini`
+- Specify style file: `$ gtklock -s ./assets/example-style.css`
 - Load a module: `$ gtklock -m /path/to/module.so`
 - Show help options: `$ gtklock -h`
+
+# Config
+By default gtklock will load `~/.config/gtklock/config.ini`.
+
+Available options are:
+- gtk-theme - Specify GTK theme
+- style - Specify style file
+- module - Load a module
+
+All options should be in the main group.
+## Example config
+```ini
+[main]
+gtk-theme=Adwaita-dark
+```
 
 # Styling
 The best way to style gtklock is by running `$ GTK_DEBUG=interactive gtklock -li` and using the widget names as selectors.
 Some of the widgets are `#window-box`, `#clock-label`, `#body`, `#error-label` and `#input-label`.
-## Setting the background
+## Example style
 ```css
 window {
    background-image: url("background.png");
