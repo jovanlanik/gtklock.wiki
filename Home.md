@@ -14,7 +14,7 @@
 The best way to style gtklock is by running `$ GTK_DEBUG=interactive gtklock -li` and using the widget names as selectors.
 Some of the widgets are `#window-box`, `#clock-label`, `#body`, `#error-label` and `#input-label`.
 ## Setting the background
-```
+```css
 window {
    background-image: url("background.png");
    background-size: cover;
