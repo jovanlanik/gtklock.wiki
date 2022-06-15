@@ -10,7 +10,7 @@
 - Specify config file: `$ gtklock -c /path/to/config.ini`
 - Specify style file: `$ gtklock -s ./assets/example-style.css`
 - Load a module: `$ gtklock -m /path/to/module.so`
-- Show help options: `$ gtklock -h`
+- Show help options: `$ gtklock --help-all`
 
 # Config
 By default gtklock will load `~/.config/gtklock/config.ini`.
