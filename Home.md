@@ -67,6 +67,7 @@ Module support is work-in-progress.
 ## References
 - https://github.com/jovanlanik/gtklock-example-module
 - https://github.com/jovanlanik/gtklock-example-module/blob/master/gtklock-module.h
+- https://github.com/jovanlanik/gtklock-userinfo-module
 
 
 
