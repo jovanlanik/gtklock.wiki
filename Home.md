@@ -12,6 +12,8 @@
 - Load a module: `$ gtklock -m /path/to/module.so`
 - Show options: `$ gtklock --help-all`
 
+In general, use `gtklock` when manually invoking the locker, and `gtklock -d` when it is being automatically invoked by something like `swayidle`.
+
 # Config
 By default gtklock will load `~/.config/gtklock/config.ini`.
 
