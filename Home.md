@@ -65,12 +65,11 @@ auth            sufficient      pam_fprintd.so
 - https://github.com/jovanlanik/gtklock/issues/11
 
 # Modules
-Module support is work-in-progress.
+Gtklock supports modules. You can load modules by running `$ gtklock -m /path/to/module.so` or adding `modules=/path/to/module.so` to your config.
 ## References
-- https://github.com/jovanlanik/gtklock-example-module
-- https://github.com/jovanlanik/gtklock-example-module/blob/master/gtklock-module.h
 - https://github.com/jovanlanik/gtklock-userinfo-module
 - https://github.com/jovanlanik/gtklock-powerbar-module
+- https://github.com/jovanlanik/gtklock-playerctl-module
 
 
 
