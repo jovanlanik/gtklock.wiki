@@ -70,7 +70,7 @@ Gtklock supports modules. You can load modules by running `$ gtklock -m /path/to
 - https://github.com/jovanlanik/gtklock-userinfo-module
 - https://github.com/jovanlanik/gtklock-powerbar-module
 - https://github.com/jovanlanik/gtklock-playerctl-module
-
+- https://gitlab.com/wef/gtklock-runshell-module
 
 
 
