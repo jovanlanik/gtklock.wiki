@@ -23,6 +23,8 @@ Available options are:
 - module - Load a module
 
 All options should be in the main group.
+
+See [ini file documentation](https://developer-old.gnome.org/glib/unstable/glib-Key-value-file-parser.html)
 ## Example config
 ```ini
 [main]
