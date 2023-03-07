@@ -66,6 +66,11 @@ auth            sufficient      pam_fprintd.so
 
 # Modules
 Gtklock supports modules. You can load modules by running `$ gtklock -m /path/to/module.so` or adding `modules=/path/to/module.so` to your config.
+
+Multiple modules can be included with:
+```
+modules=module1.so;module2.so;module3.so
+```
 ## References
 - https://github.com/jovanlanik/gtklock-userinfo-module
 - https://github.com/jovanlanik/gtklock-powerbar-module
