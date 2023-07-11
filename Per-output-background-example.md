@@ -2,7 +2,7 @@
 This example is adapted from https://github.com/jovanlanik/gtklock/issues/16#issuecomment-1155142522.
 ## Screenshot
 ![image](https://user-images.githubusercontent.com/21199271/173587787-3084e591-14a8-4002-970c-f17bdfe50a2c.png)
-## Dependancies
+## Dependencies
 - [grim](https://git.sr.ht/~emersion/grim)
 - [corrupter](https://github.com/r00tman/corrupter)
 ## Files
