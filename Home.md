@@ -79,6 +79,7 @@ modules=module1.so;module2.so;module3.so
 - https://github.com/jovanlanik/gtklock-playerctl-module
 - https://gitlab.com/wef/gtklock-runshell-module
 - https://gitlab.com/wef/gtklock-countdown-module
+- https://git.sr.ht/~aperezdc/gtklock-dpms-module
 
 
 
