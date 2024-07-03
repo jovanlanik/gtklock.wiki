@@ -24,7 +24,7 @@ Available options are:
 
 All options should be in the main group.
 
-See [ini file documentation](https://developer-old.gnome.org/glib/unstable/glib-Key-value-file-parser.html)
+See [ini file documentation](https://docs.gtk.org/glib/struct.KeyFile.html)
 ## Example config
 ```ini
 [main]
