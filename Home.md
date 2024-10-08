@@ -80,6 +80,7 @@ modules=module1.so;module2.so;module3.so
 - https://gitlab.com/wef/gtklock-runshell-module
 - https://gitlab.com/wef/gtklock-countdown-module
 - https://git.sr.ht/~aperezdc/gtklock-dpms-module
+- https://github.com/progandy/gtklock-virtkb-module
 
 
 
