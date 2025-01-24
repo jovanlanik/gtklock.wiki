@@ -20,7 +20,7 @@ By default gtklock will load `~/.config/gtklock/config.ini`.
 Available options are:
 - gtk-theme - Specify GTK theme
 - style - Specify style file
-- module - Load a module
+- modules - Load module(s)
 - time-format - Specify a [strftime(3)](https://www.man7.org/linux/man-pages/man3/strftime.3.html) time format for the clock
 
 All options should be in the main group.
