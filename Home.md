@@ -17,11 +17,21 @@ In general, use `gtklock` when manually invoking the locker, and `gtklock -d` wh
 # Config
 By default gtklock will load `~/.config/gtklock/config.ini`.
 
-Available options are:
+Some available options are:
 - gtk-theme - Specify GTK theme
 - style - Specify style file
+- layout - Load XML layout file
+- background - Load background
 - modules - Load module(s)
 - time-format - Specify a [strftime(3)](https://www.man7.org/linux/man-pages/man3/strftime.3.html) time format for the clock
+- date-format - Set date format
+- follow-focus - Follow focus between monitors
+- idle-hide - Hide form when idle
+- idle-timeout - Idle timeout in seconds
+- start-hidden - Start with hidden form
+- lock-command - Command to execute after locking
+- unlock-command - Command to execute after unlocking
+- monitor-priority - Set monitor focus priority
 
 All options should be in the main group.
 
@@ -80,15 +90,3 @@ modules=module1.so;module2.so;module3.so
 - https://gitlab.com/wef/gtklock-countdown-module
 - https://git.sr.ht/~aperezdc/gtklock-dpms-module
 - https://github.com/progandy/gtklock-virtkb-module
-
-
-
-
-
-
-
-
-
-
-
-
